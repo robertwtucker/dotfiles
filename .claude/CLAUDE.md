@@ -113,7 +113,9 @@ Workflows are implemented as skills, which load on demand:
 - `memory-write` — persist session context to `2-Areas/Agent Memory/Claude/`
 - `session-transcript` — archive substantial sessions to `3-Resources/Sessions/Claude/`
 
-**Material actions on a project require a same-session `_project.md` update.** If a session ships an artifact, makes an external commitment (email, message, decision shared with a stakeholder), changes status, or invalidates `next-action`, proactively offer to log it before ending. Don't wait for daily review to catch it — the propagation gap is a known failure mode.
+**Material actions on a project require a same-session `_project.md` update *and* a same-session daily Work Log line.** If a session ships an artifact, makes an external commitment (email, message, decision shared with a stakeholder), changes status, or invalidates `next-action`, proactively offer to log it **to both surfaces** before ending. Use `log_work` for the Work Log half.
+
+**Both halves, always — the second one is the one that gets skipped.** A session focused on a single project naturally updates that project's file and stops there, because the project file is what's in front of it. The daily note then reads thinner than the day actually was. Robert works projects in dedicated sessions and won't think to ask for the Work Log entry, so **offering it is the agent's job, not his.** Don't wait for daily review to catch it: the review's reconciliation runs *daily note → project file*, so a project-only update travels in the exact direction nothing checks.
 
 ## Quadient HTML Artifacts
 
