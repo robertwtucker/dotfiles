@@ -53,5 +53,15 @@
     "copy_on_select": true,
     "font_family": "NotoMono Nerd Font",
     "font_size": 16
+  },
+  "languages": {
+    "JSON": {
+      "formatter": {
+        "external": {
+          "command": "jq",
+          "arguments": ["."]
+        }
+      }
+    }
   }
 }
