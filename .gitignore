@@ -63,4 +63,4 @@ xcuserdata/
 
 
 ### Claude ###
-**/.claude/*.local.*
+**/.claude/settings.local.json
